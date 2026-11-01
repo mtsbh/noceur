@@ -16,6 +16,10 @@ place, no import needed. Built for DJs and audiophiles.
 
 <img src="docs/images/main.png" alt="Noceur: folder tree, tabs, a track listing with BPM, key, year and rating columns, and the player along the bottom.">
 
+
+*noceur*\
+(n.) one who stays up late
+
 ## Features
 
 **Browsing**
